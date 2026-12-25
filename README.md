@@ -3,11 +3,11 @@
 디자인신문(`dn1.kr`) 톱기사 5초 무음 영상 CDN 저장소입니다.
 Hero 5-second silent videos for DesignNews (`dn1.kr`), served via jsDelivr.
 
-## 영상 목록 (5~10초 · 무음 · H.264/MP4 · 1280×720 · 24fps)
+## 영상 목록 (5~6초 · 무음 · H.264/MP4 · 1280×720 · 24fps)
 
 | 글 ID | 파일 | 크기 | jsDelivr 주소 |
 |---|---|---|---|
-| 9417 | `dn1-9417-hero-10s.mp4` | 2.07MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9417-hero-10s.mp4` |
+| 9417 | `dn1-9417-hero-5s.mp4` | 1.31MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9417-hero-5s.mp4` |
 | 1723 | `dn1-1723-hero-6s.mp4` | 1.68MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-1723-hero-6s.mp4` |
 | 9282 | `dn1-9282-hero-5s.mp4` | 1.10MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9282-hero-5s.mp4` |
 | 9176 | `dn1-9176-hero-5s.mp4` | 1.29MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9176-hero-5s.mp4` |
