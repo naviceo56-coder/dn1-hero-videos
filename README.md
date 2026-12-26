@@ -9,6 +9,7 @@ Hero 5-second silent videos for DesignNews (`dn1.kr`), served via jsDelivr.
 |---|---|---|---|
 | 9417 | `dn1-9417-hero-5s.mp4` | 1.31MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9417-hero-5s.mp4` |
 | 9535 | `dn1-9535-hero-5s.mp4` | 0.90MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9535-hero-5s.mp4` |
+| 9535 v2 | `dn1-9535-hero-v2-5s.mp4` | 1.75MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9535-hero-v2-5s.mp4` |
 | 1723 | `dn1-1723-hero-6s.mp4` | 1.68MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-1723-hero-6s.mp4` |
 | 9282 | `dn1-9282-hero-5s.mp4` | 1.10MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9282-hero-5s.mp4` |
 | 9176 | `dn1-9176-hero-5s.mp4` | 1.29MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9176-hero-5s.mp4` |
