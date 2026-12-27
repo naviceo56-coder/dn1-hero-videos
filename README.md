@@ -13,6 +13,7 @@ Hero 5-second silent videos for DesignNews (`dn1.kr`), served via jsDelivr.
 | 1723 | `dn1-1723-hero-6s.mp4` | 1.68MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-1723-hero-6s.mp4` |
 | 9282 | `dn1-9282-hero-5s.mp4` | 1.10MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9282-hero-5s.mp4` |
 | 9176 | `dn1-9176-hero-5s.mp4` | 1.29MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9176-hero-5s.mp4` |
+| 김정기 전시(대기) | `dn1-kimjunggi-other-eye-5s.mp4` | 1.74MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-kimjunggi-other-eye-5s.mp4` |
 
 ## 주소 규칙
 
