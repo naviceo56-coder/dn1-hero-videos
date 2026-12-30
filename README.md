@@ -16,7 +16,7 @@ Hero 5-second silent videos for DesignNews (`dn1.kr`), served via jsDelivr.
 | 김정기 전시(대기) | `dn1-kimjunggi-other-eye-5s.mp4` | 1.74MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-kimjunggi-other-eye-5s.mp4` |
 | 9641 (대기) | `dn1-9641-hero-5s.mp4` | 1.23MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9641-hero-5s.mp4` |
 | 9656 (대기) | `dn1-9656-hanji-crane-5s.mp4` | 1.82MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9656-hanji-crane-5s.mp4` |
-| 9882 (대기) | `dn1-9882-jeongmi-red-sheep-5s.mp4` | 1.81MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9882-jeongmi-red-sheep-5s.mp4` |
+| 9882 (대기 · 스위스 3안 수직바 제거) | `dn1-9882-jeongmi-red-sheep-5s.mp4` | 1.87MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9882-jeongmi-red-sheep-5s.mp4` |
 
 ## 주소 규칙
 
