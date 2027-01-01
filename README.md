@@ -18,6 +18,7 @@ Hero 5-second silent videos for DesignNews (`dn1.kr`), served via jsDelivr.
 | 9656 (대기) | `dn1-9656-hanji-crane-5s.mp4` | 1.82MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9656-hanji-crane-5s.mp4` |
 | 9882 (대기 · 스위스 3안 수직바 제거) | `dn1-9882-jeongmi-red-sheep-5s.mp4` | 1.87MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9882-jeongmi-red-sheep-5s.mp4` |
 | 9963 (대기 · 백사장 v6 · 물음표 9개 → 느낌표 5+4개) | `dn1-9963-omega-2027-5s.mp4` | 1.17MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9963-omega-2027-5s.mp4` |
+| 9963 (대기 · 제이미 신작 보정 · AI 마크 제거 → `DesignNews 2027` · 태양 수평선 해무) | `dn1-9963-jamie-final-fixed-5s.mp4` | 1.71MB | `https://cdn.jsdelivr.net/gh/naviceo56-coder/dn1-hero-videos@main/dn1-9963-jamie-final-fixed-5s.mp4` |
 
 ## 주소 규칙
 
